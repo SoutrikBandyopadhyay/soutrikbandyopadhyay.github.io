@@ -1,0 +1,242 @@
+/* Minimal Mistakes / AcademicPages inspired theme with light and dark modes */
+
+:root {
+  --font-sans: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  --font-mono: Monaco, Consolas, "Lucida Console", monospace;
+
+  /* Light theme (exact values from old_website/_sass/_variables.scss) */
+  --bg: #ffffff;
+  --bg-subtle: #fafafa;
+  --text: #494e52;
+  --text-strong: #313436;
+  --text-muted: #7a8288;
+  --border: #f2f3f3;
+  --border-strong: #bdc1c4;
+  --link: #52adc8;
+  --link-hover: #3e8296;
+  --masthead-bg: #ffffff;
+  --masthead-link: #7a8288;
+  --masthead-link-hover: #5c6266;
+  --masthead-underline: #bdc1c4;
+  --footer-bg: #f2f3f3;
+  --footer-border: #bdc1c4;
+  --footer-text: #7a8288;
+  --dropdown-bg: #ffffff;
+  --dropdown-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
+  --btn-inverse-bg: #ffffff;
+  --btn-inverse-text: #494e52;
+  --btn-inverse-border: #bdc1c4;
+
+  --max-width: 1280px;
+  --content-max-width: 820px;
+  --radius: 4px;
+  --transition: 0.2s ease-in-out;
+}
+
+:root.dark {
+  --bg: #181b1e;
+  --bg-subtle: #202428;
+  --text: #d5d9dc;
+  --text-strong: #f0f2f4;
+  --text-muted: #9aa3ab;
+  --border: #2c3136;
+  --border-strong: #3c4248;
+  --link: #6cc0da;
+  --link-hover: #90d2e6;
+  --masthead-bg: #181b1e;
+  --masthead-link: #b0b8bf;
+  --masthead-link-hover: #f0f2f4;
+  --masthead-underline: #52adc8;
+  --footer-bg: #1f2327;
+  --footer-border: #2f353b;
+  --footer-text: #9aa3ab;
+  --dropdown-bg: #22262b;
+  --dropdown-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --btn-inverse-bg: #22262b;
+  --btn-inverse-text: #e1e5e8;
+  --btn-inverse-border: #3c4248;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  margin: 1.8em 0 0.5em;
+  line-height: 1.25;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.563em;
+}
+
+h2 {
+  font-size: 1.25em;
+}
+
+h3 {
+  font-size: 1.05em;
+}
+
+p {
+  margin: 0 0 1.2em;
+}
+
+ul, ol {
+  margin: 0 0 1.2em;
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.35em;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+pre {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.85em 1em;
+  overflow-x: auto;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+/* Main two-column shell matching old_website */
+.main-container {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 2em auto 3em;
+  padding: 0 1.25em;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+}
+
+@media (min-width: 925px) {
+  .main-container {
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 3em;
+    align-items: start;
+  }
+}
+
+/* Right content column */
+.page-content {
+  width: 100%;
+  max-width: var(--content-max-width);
+  min-width: 0;
+}
+
+.page-title {
+  margin-top: 0;
+  margin-bottom: 0.75em;
+  line-height: 1.15;
+  font-size: 1.75em;
+  color: var(--text-strong);
+}
+
+.page-content h2 {
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--border);
+}
+
+.archive-subtitle {
+  margin: 1.6em 0 0.75em;
+  padding-bottom: 0.4em;
+  font-size: 1.1em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.author-me {
+  color: var(--text-strong);
+  font-weight: 700;
+}
+
+/* Subtle muted inline action buttons (e.g. BibTeX toggle) */
+.inline-btn {
+  display: inline-block;
+  padding: 0.15em 0.55em;
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-decoration: none;
+  transition: color var(--transition), border-color var(--transition), background-color var(--transition);
+}
+
+.inline-btn:hover {
+  color: var(--text-strong);
+  border-color: var(--link);
+}
+
+.status-note {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.error-note {
+  color: #c94a46;
+}
+
+@media (max-width: 924px) {
+  .main-container {
+    margin-top: 1.25em;
+  }
+}

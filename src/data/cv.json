@@ -1,0 +1,87 @@
+{
+  "education": [
+    {
+      "degree": "Ph.D. in Control Theory",
+      "institution": "Indian Institute of Technology Delhi",
+      "institutionShort": "IIT Delhi",
+      "url": "https://home.iitd.ac.in/",
+      "detail": "CGPA: 10/10",
+      "year": "August 2026",
+      "note": "Prime Minister's Research Fellow in the Control and Automation Group."
+    },
+    {
+      "degree": "Dual Degree B.Tech. - M.Tech. in Electrical Engineering",
+      "institution": "Indian Institute of Engineering Science and Technology, Shibpur",
+      "institutionShort": "IIEST Shibpur",
+      "url": "https://www.iiests.ac.in/",
+      "detail": "CGPA: 9.46/10",
+      "year": "2020",
+      "note": "Masters Thesis: \"Application of Reinforcement Learning for Safe and Adaptive Control of Dynamical Systems\"."
+    }
+  ],
+  "experience": [
+    {
+      "period": "June 2026 - Present",
+      "role": "Postdoctoral Researcher",
+      "institution": "University of North Carolina at Charlotte",
+      "bullets": [
+        "Working on Multi-agent Reinforcement Learning and Game Theoretic control."
+      ]
+    },
+    {
+      "period": "Summer 2018",
+      "role": "Research Assistant",
+      "institution": "Jadavpur University",
+      "supervisor": "Prof. Ranjit Kumar Barai, Department of Electrical Engineering",
+      "bullets": [
+        "Fabricated an Intelligent Landmark Recognition Mobile Robot with all associated driver circuits along with controller software written on Raspberry Pi.",
+        "Implemented a Fuzzy-Proportional Integral Controller from scratch in Python for the Raspberry Pi platform to detect and navigate towards objects of interest. The resulting controller effectively migrated towards placards placed in a room and showed robust performance with respect to camera noise."
+      ]
+    },
+    {
+      "period": "Winter 2017",
+      "role": "Research Assistant",
+      "institution": "IIEST Shibpur",
+      "supervisor": "Prof. Aparajita Sengupta, Department of Electrical Engineering",
+      "bullets": [
+        "Applied Reinforcement Learning Control Algorithms to control a Hardware Continuum Robot (Soft Robot) via MATLAB. The original system was a complex system owing to its high DoF. My controller optimally controlled the system with better performance than the methods in the literature."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": ["Assembly", "C", "C++", "JavaScript", "LaTeX", "MATLAB", "Python", "VHDL"]
+    },
+    {
+      "category": "Frameworks",
+      "items": ["PyTorch", "ROS", "TensorFlow"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Prime Minister's Research Fellowship (May 2021)",
+      "detail": ""
+    },
+    {
+      "title": "\"Recommendation with Commendation\" in PMRF Annual Review",
+      "detail": "Awarded towards the research performed in April 2021 - May 2022; one of only 10 people nationwide for the Electrical Engineering and Electronics Engineering broad area.",
+      "link": "https://www.pmrf.in/03-electrical-engineering-electronics-engineering"
+    }
+  ],
+  "reviews": [
+    "Robotics and Autonomous Systems, Elsevier",
+    "American Control Conference, IEEE",
+    "Conference on Decision and Control, IEEE",
+    "International Journal of Control, Taylor & Francis",
+    "Transactions on Neural Networks and Learning Systems, IEEE",
+    "Transactions on Aerospace and Electronic Systems, IEEE",
+    "Automatica, Elsevier"
+  ],
+  "volunteer": [
+    "Student Volunteer for IEEE CDC 2021, Austin, TX, USA."
+  ],
+  "responsibilities": [
+    "Mentored undergraduate students for their summer research internships (Summer 2019)."
+  ]
+}

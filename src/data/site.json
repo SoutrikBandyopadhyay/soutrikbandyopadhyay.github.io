@@ -1,0 +1,96 @@
+{
+  "title": "Soutrik Bandyopadhyay",
+  "name": "Soutrik Bandyopadhyay",
+  "description": "Postdoctoral Researcher at University of North Carolina at Charlotte",
+  "keywords": "Soutrik Bandyopadhyay, Reinforcement Learning, Multi-agent Reinforcement Learning, Game Theoretic Control, Safe RL, Nonlinear Control, Control Barrier Functions, UNC Charlotte, IIT Delhi",
+  "url": "https://soutrikband.in",
+  "copyrightYear": 2026,
+  "author": {
+    "name": "Soutrik Bandyopadhyay",
+    "avatar": "/dp.jpg",
+    "bio": "Postdoctoral Researcher at University of North Carolina at Charlotte",
+    "location": "Charlotte, NC, USA",
+    "email": "sbandyop@charlotte.edu",
+    "namePatterns": [
+      "Soutrik Bandyopadhyay",
+      "Bandyopadhyay, Soutrik",
+      "S. Bandyopadhyay"
+    ],
+    "links": [
+      {
+        "label": "Google Scholar",
+        "icon": "academicons:google-scholar",
+        "url": "https://scholar.google.co.in/citations?user=hwyaMt4AAAAJ&hl=en"
+      },
+      {
+        "label": "ORCID",
+        "icon": "academicons:orcid",
+        "url": "https://orcid.org/0000-0002-9303-2495"
+      },
+      {
+        "label": "ResearchGate",
+        "icon": "mdi:researchgate",
+        "url": "https://www.researchgate.net/profile/Soutrik-Bandyopadhyay"
+      },
+      {
+        "label": "GitHub",
+        "icon": "mdi:github",
+        "url": "https://github.com/SoutrikBandyopadhyay"
+      },
+      {
+        "label": "LinkedIn",
+        "icon": "mdi:linkedin",
+        "url": "https://www.linkedin.com/in/soutrik-band"
+      },
+      {
+        "label": "Twitter",
+        "icon": "mdi:twitter",
+        "url": "https://twitter.com/SoutrikBand"
+      }
+    ]
+  },
+  "nav": [
+    { "label": "Publications", "to": "/publications" },
+    { "label": "Experience", "to": "/teaching" },
+    { "label": "CV", "to": "/cv" }
+  ],
+  "footer": {
+    "followLinks": [
+      { "label": "GitHub", "icon": "mdi:github", "url": "https://github.com/SoutrikBandyopadhyay" },
+      { "label": "Twitter", "icon": "mdi:twitter", "url": "https://twitter.com/SoutrikBand" },
+      { "label": "Google Scholar", "icon": "academicons:google-scholar", "url": "https://scholar.google.co.in/citations?user=hwyaMt4AAAAJ&hl=en" }
+    ]
+  },
+  "home": {
+    "title": "About Me",
+    "intro": [
+      "Hi! I am Soutrik, a Postdoctoral Researcher at the <a href=\"https://www.charlotte.edu/\" target=\"_blank\" rel=\"noopener\">University of North Carolina at Charlotte</a>, working on <strong>Multi-agent Reinforcement Learning and Game Theoretic control</strong>.",
+      "I received my Ph.D. in Control Theory from the <a href=\"https://home.iitd.ac.in/\" target=\"_blank\" rel=\"noopener\">Indian Institute of Technology, Delhi</a>, where I was a <a href=\"https://pmrf.in\" target=\"_blank\" rel=\"noopener\">Prime Minister's Research Fellow</a> at the <a href=\"http://control.iitd.ac.in/\" target=\"_blank\" rel=\"noopener\">Control and Automation Group</a>. Prior to that, I graduated from the <a href=\"https://www.iiests.ac.in/\" target=\"_blank\" rel=\"noopener\">Indian Institute of Engineering Science and Technology, Shibpur</a> with a Dual Degree B.Tech.-M.Tech. in Electrical Engineering. My Masters Thesis was titled \"Application of Reinforcement Learning for Safe and Adaptive Control of Dynamical Systems\".",
+      "My research interests lie in the domain of <strong>Reinforcement Learning for the control of Nonlinear Systems</strong>, with a focus on safety, convergence, and multi-agent coordination."
+    ],
+    "researchInterests": [
+      "Safe Reinforcement Learning",
+      "Convergence Analysis of Learning Based Algorithms",
+      "Nonlinear Control",
+      "Adaptive Control",
+      "Control Barrier Functions",
+      "Multi-agent Reinforcement Learning",
+      "Game Theoretic Control"
+    ],
+    "selectedPubKeys": [
+      "arora2026balancing",
+      "dey2026initial",
+      "bandyopadhyay2025lagrangian",
+      "bandyopadhyay2023safe"
+    ],
+    "news": [
+      { "year": "Aug 2026", "text": "Completed Ph.D. in Control Theory at IIT Delhi." },
+      { "year": "Jun 2026", "text": "Joined University of North Carolina at Charlotte as a Postdoctoral Researcher." },
+      { "year": "2025", "text": "Paper on Lagrangian-based safe RL accepted in <em>Automatica</em>." },
+      { "year": "2023", "text": "Paper on safe Q-learning for continuous-time linear systems presented at IEEE CDC 2023." },
+      { "year": "2022", "text": "Awarded \"Recommendation with Commendation\" in PMRF Annual Review." },
+      { "year": "2021", "text": "Awarded Prime Minister's Research Fellowship. Joined IIT Delhi for Ph.D." },
+      { "year": "2019", "text": "Paper on RL-based self-tuning PID controllers presented at IEEE IBSSC 2019." }
+    ]
+  }
+}
